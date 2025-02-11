@@ -1,5 +1,3 @@
-# Skill Configuration Guide
-
 ## Configuration File Location
 1. Global config folder: `./config/advskills_re/skills`
 2. Save-specific config folder: `./saves/[savename]/serverconfig/advskills_re/skills`
