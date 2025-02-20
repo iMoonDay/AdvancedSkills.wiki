@@ -1,4 +1,4 @@
-## Skill Settings Generator
+## Skill Config Generator
 [v3 Beta (Currently only in Chinese)](https://imoonday.github.io/AdvancedSkills/)
 
 ## Configuration File Location
